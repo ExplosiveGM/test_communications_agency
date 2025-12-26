@@ -1,0 +1,7 @@
+development:
+  access_secret: development_access_secret
+  refresh_secret: development_refresh_secret
+
+test:
+  access_secret: test_access_secret
+  refresh_secret: test_refresh_secret
